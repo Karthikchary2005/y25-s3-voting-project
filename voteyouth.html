@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Vote Your Voice</title>
+  <style>
+     @keyframes gradientShift {
+      0% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 50% 100%;
+      }
+      100% {
+        background-position: 0% 100%;
+      }
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+      background: linear-gradient(270deg, #1f1629, #2575fc, #ffaa00, #00c3ff, #ff007a);
+      background-size: 1000% 1000%;
+      animation: gradientShift 10s ease infinite;
+      transition: background-color 1s ease;
+    }
+
+    header {
+      background-color: #00529b;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.2em;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    section {
+      margin-top: 30px;
+      background: rgb(212, 211, 211);
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: flex;
+      align-items:center;
+      gap: 20px;
+      max-width: 1300px;
+    }
+    section img {
+      width: 140px;
+      height: auto;
+      border-radius: 12px;
+      flex-shrink: 0;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    section img:hover {
+      transform: scale(1.05);
+    }
+    section div.content {
+      flex: 1;
+    }
+
+    h2 {
+      color: #00529b;
+      border-bottom: 3px solid #00529b;
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+    ul {
+      list-style: inside disc;
+      line-height: 1.6;
+      margin: 0;
+      padding-left: 0;
+      font-size: 15px;
+    }
+    ol {
+      padding-left: 24px;
+      line-height: 1.6;
+      margin: 0;
+      font-size: 15px;
+    }
+
+    footer {
+      margin-top: 50px;
+      text-align: center;
+      font-size: 1em;
+      color: #444;
+      font-weight: 600;
+    }
+
+    a {
+      color: #004080;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+    a:hover {
+      text-decoration: underline;
+      color: #002a60;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Vote Your Voice</h1>
+  </header>
+
+  <section>
+    <img src="https://img.freepik.com/free-vector/vote-indian-election-background-political-awareness_1017-50359.jpg" alt="Youth Voting Icon" />
+    <div class="content">
+      <h2>Why Youth Voting Matters</h2>
+      <ul>
+        <li>Your vote shapes the future—make your voice heard.</li>
+        <li>Young voters influence policies on education, jobs, climate, and more.</li>
+        <li>By voting, people protect their rights, equality, and freedom for future generations.</li>
+        <li>Voting is both a right and a responsibility.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <img src="https://static.vecteezy.com/system/resources/previews/045/935/138/non_2x/register-to-vote-hand-hold-megaphone-speaker-for-announce-attention-please-shouting-people-advertisement-speech-symbol-vector.jpg" alt="Register to Vote Icon" style="height: 150px;" width="50px" />
+    <div class="content">
+      <h2>How to Register to Vote</h2>
+      <ol>
+        <li>Enter your full name in the "Full Name" field at the top of the form.</li>
+        <li>Type your email address in the "Email Address" field to provide a valid contact.</li>
+        <li>Fill in your phone number in the respective field, making sure it is accurate.</li>
+        <li>Select your gender by choosing one of the radio buttons: Male, Female, or Other.</li>
+        <li>Set your date of birth using the date picker in the "Date of Birth" field.</li>
+        <li>Choose your constituency from the dropdown list labeled "Constituency".</li>
+        <li>Enter your full address in the "Address" box, then click the blue "Register to Vote" button to submit the form.</li>
+      </ol>
+      <p>For more information and registration, visit your <a href="http://127.0.0.1:5501/project/registrationform.html" target="_blank" rel="noopener noreferrer"><b><big>voter registration site</big></b></a>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p id="footerText">Empower yourself. Register. Vote. Shape your future.</p>
+  </footer>
+
+  
+  <script>
+    
+    window.onload = function() {
+      alert("Welcome! Let’s learn about the power of your vote.");
+    };
+
+    
+    const header = document.querySelector("header");
+    header.addEventListener("mouseenter", () => {
+      header.style.backgroundColor = "#0073e6";
+    });
+    header.addEventListener("mouseleave", () => {
+      header.style.backgroundColor = "#00529b";
+    });
+
+    
+const footer = document.getElementById("footerText");
+    const year = new Date().getFullYear();
+    footer.innerHTML += " © " + year;
+  </script>
+</body>
+</html>

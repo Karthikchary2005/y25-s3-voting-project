@@ -1,0 +1,24 @@
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: linear-gradient(270deg, #6a11cb, #2575fc, #ffaa00, #00c3ff, #ff007a);
+  background-size: 1000% 1000%;
+  animation: gradientShift 15s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#gameCanvas {
+  border: 3px solid #fff;
+  background: transparent;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.5);
+}

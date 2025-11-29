@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Online Vote Registration Form</title>
+  <style>
+    /* Infinite shifting color gradient background */
+    @keyframes gradientShift {
+      0% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 50% 1000%;
+      }
+      100% {
+        background-position: 0% 100%;
+      }
+    }
+    *{
+      margin: auto;
+    }
+    
+    body {
+      margin-left: 20px;
+      margin-right: 20px;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(270deg, #6a11cb, #2575fc, #ffaa00, #00c3ff, #ff007a);
+      background-size: 1000% 1000%;
+      animation: gradientShift 10s ease infinite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .registration-form {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      width: 100%;
+      max-width: 450px;
+      color: #333;
+    }
+    
+    .registration-form h2 {
+      margin-bottom: 25px;
+      text-align: center;
+      color: #222;
+    }
+    
+    .form-group {
+      margin-bottom: 18px;
+    }
+    
+    label {
+      display: block;
+      margin-bottom: 7px;
+      font-weight: 600;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1.8px solid #999;
+      border-radius: 6px;
+      box-sizing: border-box;
+      font-size: 15px;
+      transition: border-color 0.3s ease;
+      resize: vertical;
+    }
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="tel"]:focus,
+    input[type="date"]:focus,
+    select:focus,
+    textarea:focus {
+      border-color: #2575fc;
+      outline: none;
+    }
+    
+    textarea {
+      min-height: 70px;
+    }
+    
+    .gender-options {
+      display: flex;
+      gap: 15px;
+      margin-top: 6px;
+    }
+    .gender-options label {
+      font-weight: normal;
+      color: #444;
+    }
+    
+    button {
+      width: 100%;
+      background-color: #2575fc;
+      color: white;
+      font-size: 17px;
+      font-weight: 600;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    
+    button:hover {
+      background-color: #1a54c1;
+    }
+  </style>
+</head>
+<body>
+  <form class="registration-form" action="#" method="post">
+    <h2>Vote Registration</h2>
+
+    <div class="form-group">
+      <label for="fullName">Full Name</label>
+      <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required />
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required />
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required pattern="[0-9]{10}" title="Enter 10 digit phone number" />
+    </div>
+
+    <div class="form-group">
+      <label>Gender</label>
+      <div class="gender-options">
+        <label><input type="radio" name="gender" value="male" required /> Male</label>
+        <label><input type="radio" name="gender" value="female" /> Female</label>
+        <label><input type="radio" name="gender" value="other" /> Other</label>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" required />
+    </div>
+
+    
+    <div class="form-group">
+      <label for="address">Address</label>
+      <textarea id="address" name="address" placeholder="Enter your address" required></textarea>
+    </div>
+
+    <button type="submit">Register to Vote</button>
+  </form>
+</body>
+</html>
